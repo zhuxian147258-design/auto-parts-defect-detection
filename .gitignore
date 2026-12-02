@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.idea/
+.vscode/
+
+# 数据集 / 标签（体积过大，不入库）
+dataset/images/
+dataset/labels/
+runs/
+
+# 训练权重
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# GUI 运行产物
+gui/results/
+gui/models/

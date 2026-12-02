@@ -1,0 +1,9 @@
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: Pass
+  1: Outer broken
+  2: Fixed plate broken
+nc: 3

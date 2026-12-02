@@ -1,0 +1,18 @@
+# --- 深度学习 / 推理 ---
+torch>=2.0,<3
+torchvision>=0.15,<1
+ultralytics>=8.2,<9
+opencv-python>=4.9
+
+# --- 桌面端 ---
+PyQt5>=5.15,<5.16
+
+# --- 训练辅助 ---
+numpy>=1.24,<2.0
+pandas>=2.0,<3
+matplotlib>=3.7,<4
+seaborn>=0.12,<1
+tqdm>=4.66,<5
+PyYAML>=6.0
+Pillow>=9,<12
+psutil>=5.9
